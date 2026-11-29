@@ -8,6 +8,7 @@ A modern, console-style "operating system" that runs entirely in your browser fr
 - **Games:** Neon Snake, Brick Blitz, Merge 2048, Sky Hopper, Pair Up and Tri-Tac, with high scores and play time.
 - **Apps:** Browser, Pets, Music (live generative synth tracks), Trophies, Settings, Notes, Paint, Calculator and Clock (world clock, stopwatch, timer), plus your own web shortcuts.
 - **Gamepad first:** D-pad/stick navigation, A select, B back, Start quick menu, Select search, LB/RB tabs, Y options, rumble, controller tester, Xbox/Nintendo layouts. Keyboard, mouse and touch work too.
+- **Controller everywhere:** every app, game and menu works with a gamepad. Long pages scroll when there's nothing focusable nearby, the right stick scrolls, LT/RT page up/down, LB/RB switch tabs, sections, tracks and browser history. Wikipedia and Wiktionary open in a controller-friendly Reader mode (links and search included); other websites can be scrolled with the controller. Paint has a controller cursor (hold A to draw). Settings → Controllers has a full controller guide.
 - **On-screen keyboard** for text fields when using a controller. While a controller is connected the phone's own keyboard never pops up.
 - **Status bar:** time and date, network status and speed test, battery, controller indicator, notifications.
 - **Fun:** a desktop pet that roams the home screen, wobbly jelly animations, confetti, 20 trophies, animated wallpapers, dark/light/OLED themes, screensaver.
@@ -25,6 +26,7 @@ Fullscreen is on by default and starts on your first click or key press (browser
 | Esc | Back (B) |
 | F1 or `` ` `` | Quick menu (Start) |
 | `/` | Search (Select) |
-| `[` `]` / PgUp PgDn | Switch tabs (LB / RB) |
+| `[` `]` | Tabs, sections, back/forward (LB / RB) |
+| PgUp PgDn | Page up / down (LT / RT) |
 | Delete | Tile options (Y) |
 | WASD, P | Move / pause in games |
